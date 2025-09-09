@@ -1,0 +1,21 @@
+# ---------- IntelliJ IDEA ----------
+.idea/
+*.iml
+
+# ---------- Build outputs ----------
+/out/
+/target/
+/build/
+*.class
+
+# ---------- OS / Misc ----------
+.DS_Store
+*.log
+
+# ---------- Program-generated outputs ----------
+# 运行后生成的报告文件不进版本库
+**/Report.txt
+**/ReportMax.txt
+
+# ---------- Keep sample inputs (if you put them here) ----------
+!resource/**
